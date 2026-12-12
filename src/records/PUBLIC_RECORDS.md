@@ -141,7 +141,7 @@
 - [BehindTheNames](https://www.behindthename.com)
 - [My CSE for search in 48 pastebin sites](https://cipher387.github.io/pastebinsearchengines)
 - [Anywho](https://anywho.com)
-- [Usersearch.org](https://usersearch.org/index.php)
+- [UserSearch.com](https://usersearch.com/)
 - [Ellis Island](https://heritage.statueofliberty.org)
 - [recordsearch.naa.gov.au](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/PassengerSearch.aspx)
 - [SpyDialer](https://www.spydialer.com)
