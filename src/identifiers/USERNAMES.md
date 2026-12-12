@@ -120,7 +120,7 @@
 - [Seekr](https://github.com/seekr-osint/seekr)
 - [SherlockEye](https://sherlockeye.io)
 - [Snoop](https://github.com/snooppr/snoop/blob/master/README.en.md)
-- [User Search](https://www.usersearch.org)
+- [User Search](https://usersearch.com/)
 
 
 ## USERNAME

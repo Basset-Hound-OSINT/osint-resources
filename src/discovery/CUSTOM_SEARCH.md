@@ -256,7 +256,7 @@
 - [IntelTechniques OSINT](https://inteltechniques.com/tools)
 - [SynapsInt](https://synapsint.com)
 - [MetaDefender](https://metadefender.opswat.com)
-- [Username Search](https://usersearch.org)
+- [Username Search](https://usersearch.com/)
 - [LinkScope](https://github.com/AccentuSoft/LinkScope_Client)
 
 
